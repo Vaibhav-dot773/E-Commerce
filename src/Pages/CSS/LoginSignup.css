@@ -1,0 +1,63 @@
+.Loginsignup{
+    width: 100%;
+    height: 80vh;
+    background: #fce3fe;
+    padding-top: 100px;
+}
+.Loginsignup-container{
+    width: 580px;
+    height: 600px;
+    background: white;
+    margin: auto;
+    padding: 40px 60px;
+}
+.Loginsignup-container h1{
+    margin: 20px 0px;
+}
+.Loginsignup-fields{
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+    margin-top: 30px;
+}
+.Loginsignup-fields input{
+    width: 100%;
+    height: 72px;
+    border: 1px solid #c9c9c9;
+    outline: none;
+    color: #5c5c5c;
+    padding-left: 20px;
+    font-size: 18px;
+}
+.Loginsignup-container button{
+    width: 580px;
+    height: 72px;
+    color: white;
+    background: #ff4141;
+    border: none;
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+
+}
+.Loginsignup-login{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #5c5c5c;
+    font-weight: 500;
+
+}
+.Loginsignup-login span{
+   color: #ff4141;
+   font-weight: 600;
+}
+.Loginsignup-agree{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+    color: #5c5c5c;
+    font-size: 18px;
+    font-weight: 500;
+}
