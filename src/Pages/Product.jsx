@@ -13,10 +13,10 @@ const Product = (props) => {
     
     const { productID } = useParams();
     const product = all_product.find((e)=> e.id === Number(productID));
-    console.log("product---",product);
+    
   return (
     <div>
-     <Breadcrum product={product} category={category} name = {name}/>
+     <Breadcrum product={product}/>
      <ProductDisplay product={product}/>
      <DescriptionBox/>
      <RelatedProducts/>
